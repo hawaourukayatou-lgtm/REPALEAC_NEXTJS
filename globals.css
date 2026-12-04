@@ -1,0 +1,113 @@
+
+/* Reset */
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Animated logo image */
+.logo img {
+    width: 180px;
+    height: auto;
+    animation: spin 10s linear infinite;
+    display: block;
+     margin:auto;
+}
+
+/* Logo animation */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Page background */
+body {
+    background-image:
+        linear-gradient(
+            rgba(0, 80, 30, 0.45),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("/Image/Background%20(2).jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 750px;
+    padding: 40px 20px;
+}
+
+/* Logo text and image wrapper */
+.logo {
+    margin-bottom: 30px;
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #3e9958;
+}
+
+/* Development badge */
+.badge {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    border: 1px solid green;
+    border-radius: 50px;
+    background: green;
+    color: #0dd165;
+    font-size: 14px;
+}
+
+/* Main heading */
+h1 {
+    margin-bottom: 20px;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+/* Description */
+.container p {
+    margin-bottom: 35px;
+    color: #e0ebe3;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+    color: #f4faf6;
+    font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .logo {
+        font-size: 36px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .container p {
+        font-size: 16px;
+    }
+}
+
